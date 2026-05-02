@@ -1,0 +1,44 @@
+# Data Governance & Data Quality Dashboard (Power BI)
+
+## Overview
+This project demonstrates a data governance and data quality monitoring solution built using Power BI. It simulates an enterprise environment where data is monitored for quality, consistency, and risk.
+
+## Objectives
+- Define Critical Data Elements (CDEs)
+- Implement Data Quality Rules
+- Track Data Quality Metrics and KPIs
+- Monitor Data Quality Exceptions
+- Provide governance reporting through dashboards
+
+## Dataset
+The dataset includes:
+- Users
+- Roles
+- Permissions
+- Access Logs
+
+## Tools Used
+- Power BI
+- SQL
+- Excel/CSV
+
+## Key Features
+- Data Quality Score (completeness, consistency)
+- Exception tracking and remediation monitoring
+- Risk indicators (failed logins, inactive users)
+- Governance reporting dashboard
+
+## Governance Concepts Applied
+- Data Quality Management
+- Metadata and Data Definitions
+- Data Lineage (conceptual)
+- Exception Management
+- KPI Monitoring
+
+## Outcome
+This project demonstrates the ability to design and implement a data governance monitoring solution aligned with industry best practices.
+
+## Future Improvements
+- Integrate real-time data pipeline
+- Add automated alerts for data quality issues
+- Extend with data catalog integration (e.g., Collibra)
